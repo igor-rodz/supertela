@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:focusable="true" android:focusableInTouchMode="true" android:clickable="true" android:layout_width="@dimen/_100sdp" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/_3sdp" android:layout_marginRight="@dimen/_3sdp" android:layout_marginHorizontal="@dimen/_3sdp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/image_episode" android:layout_width="fill_parent" android:layout_height="@dimen/_50sdp" android:src="@drawable/episode_error_bg" android:contentDescription="Episode cover" />
+    <ProgressBar android:id="@id/seekBar" android:focusable="false" android:visibility="visible" android:clickable="false" android:layout_width="fill_parent" android:layout_height="@dimen/_3sdp" android:layout_marginBottom="-2.0sp" android:progress="50" android:progressDrawable="@drawable/seek_bar" android:paddingStart="-2.0sp" android:paddingEnd="-2.0sp" style="@style/VodItemProgressBar" />
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/_1sdp">
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <TextView android:textSize="@null" android:textColor="@color/white" android:id="@id/txt_label" android:background="@drawable/translucent_bg" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="S1.E1" />
+            <TextView android:textSize="@null" android:id="@id/txt_duration" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="00:00:00" android:layout_marginStart="@dimen/_3sdp" />
+        </LinearLayout>
+        <ImageView android:id="@id/image_play" android:visibility="visible" android:layout_width="@dimen/_15sdp" android:layout_height="@dimen/_15sdp" android:src="@drawable/ic_play" app:tint="@color/white" />
+    </LinearLayout>
+    <TextView android:textSize="@dimen/_10sdp" android:textStyle="bold" android:textColor="@color/white" android:ellipsize="marquee" android:id="@id/txt_name" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/_1sdp" android:text="Episode 0101" android:singleLine="true" android:marqueeRepeatLimit="marquee_forever" />
+</LinearLayout>

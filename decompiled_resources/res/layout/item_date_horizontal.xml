@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/main_lay" android:focusable="true" android:clickable="true" android:layout_width="wrap_content" android:layout_height="@dimen/_25sdp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textSize="@dimen/_9sdp" android:textColor="@color/white" android:id="@id/txt_date" android:paddingLeft="@dimen/_6sdp" android:paddingRight="@dimen/_6sdp" android:paddingBottom="@dimen/_1sdp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/_6sdp" android:layout_marginBottom="@dimen/_6sdp" android:text="Dec 13, 2025" android:layout_marginVertical="@dimen/_6sdp" android:paddingHorizontal="@dimen/_6sdp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <View android:id="@id/bottom_bar" android:background="@color/color_red" android:layout_width="0.0dip" android:layout_height="@dimen/_1sdp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="@id/txt_date" app:layout_constraintStart_toStartOf="@id/txt_date" />
+</androidx.constraintlayout.widget.ConstraintLayout>

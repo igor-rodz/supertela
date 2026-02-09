@@ -1,0 +1,75 @@
+# APKs intermediários
+Tela_Mais_aligned.apk
+Tela_Mais_unaligned.apk
+*.idsig
+
+# Smali (regenerável do APK)
+decompiled_resources/smali/
+
+# Build artifacts
+decompiled_resources/build/
+
+# Metadados do APK (desnecessários)
+decompiled_resources/original/
+decompiled_resources/kotlin/
+decompiled_resources/META-INF/
+decompiled_resources/unknown/
+
+# JADX resources (duplicata de decompiled_resources/res)
+decompiled_source/resources/
+
+# Bibliotecas decompiladas (manter só iptv/)
+decompiled_source/sources/a*/
+decompiled_source/sources/b*/
+decompiled_source/sources/c*/
+decompiled_source/sources/d*/
+decompiled_source/sources/e*/
+decompiled_source/sources/f*/
+decompiled_source/sources/g*/
+decompiled_source/sources/h*/
+decompiled_source/sources/i0/
+decompiled_source/sources/i1/
+decompiled_source/sources/i2/
+decompiled_source/sources/i3/
+decompiled_source/sources/i4/
+decompiled_source/sources/i5/
+decompiled_source/sources/i6/
+decompiled_source/sources/i7/
+decompiled_source/sources/i8/
+decompiled_source/sources/i9/
+decompiled_source/sources/ia/
+decompiled_source/sources/ib/
+decompiled_source/sources/ic/
+decompiled_source/sources/id/
+decompiled_source/sources/io/
+decompiled_source/sources/j*/
+decompiled_source/sources/k*/
+decompiled_source/sources/l*/
+decompiled_source/sources/m*/
+decompiled_source/sources/n*/
+decompiled_source/sources/o*/
+decompiled_source/sources/p*/
+decompiled_source/sources/q*/
+decompiled_source/sources/r*/
+decompiled_source/sources/s*/
+decompiled_source/sources/t*/
+decompiled_source/sources/u*/
+decompiled_source/sources/v*/
+decompiled_source/sources/w*/
+decompiled_source/sources/x*/
+decompiled_source/sources/y*/
+decompiled_source/sources/z*/
+decompiled_source/sources/com/
+decompiled_source/sources/org/
+decompiled_source/sources/android/
+decompiled_source/sources/androidx/
+decompiled_source/sources/kotlin/
+decompiled_source/sources/okhttp3/
+decompiled_source/sources/retrofit2/
+decompiled_source/sources/eightbitlab/
+
+# Temp files
+sizes.txt
+Thumbs.db
+Desktop.ini
+.DS_Store
